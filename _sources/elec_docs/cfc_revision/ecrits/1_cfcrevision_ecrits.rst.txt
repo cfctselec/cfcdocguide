@@ -1,0 +1,50 @@
+.. autosummary::
+   :toctree: generated
+
+Révisions – Examens écrits
+==========================
+
+Objectif
+--------
+
+**Réussir l’examen écrit du CFC en maîtrisant le temps et la méthode.**
+
+La lenteur : votre pire ennemi
+------------------------------
+
+Aux examens écrits du CFC, **la lenteur est la principale cause d’échec**.
+
+Ce n’est pas le manque de connaissances qui fait échouer,
+mais **l’incapacité à terminer les exercices dans le temps imparti**.
+
+
+Pourquoi la lenteur est fatale
+------------------------------
+
+- Le temps est **strictement limité**
+- Les exercices sont **nombreux**
+- Chaque minute perdue augmente le stress
+- Le stress provoque des **erreurs évitables**
+
+La solution : la répétition systématique
+----------------------------------------
+
+La seule méthode efficace est simple et connue :
+
+- Refaire **souvent** les mêmes types d’exercices
+- Automatiser les calculs
+- Reconnaître immédiatement la méthode à appliquer
+- Gagner du temps **sans réfléchir inutilement**
+
+.. warning::
+
+   À l’examen, vous ne devez plus *chercher* la méthode,
+   vous devez **l’appliquer automatiquement**.
+
+
+
+.. important::
+
+   **Tous les examens avec les corrigés**
+
+   https://qrhd1.github.io/oldcfc/

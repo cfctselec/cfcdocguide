@@ -1,0 +1,7 @@
+Examens écrits
+==============
+
+.. toctree::
+   :maxdepth: 1
+
+   1_cfcrevision_ecrits

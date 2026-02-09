@@ -1,0 +1,66 @@
+.. autosummary::
+   :toctree: generated
+
+Révisions – Examens oraux
+=========================
+
+Objectif
+--------
+
+**Réussir l’examen oral du CFC en démontrant sa compréhension,
+sa culture générale professionnelle et sa capacité à expliquer clairement.**
+
+La méconnaissance : votre pire ennemi
+-------------------------------------
+
+Aux examens oraux du CFC, **le plus grand danger n’est pas le stress,
+mais le manque de culture générale technique**.
+
+Ce n’est pas la récitation qui est évaluée,
+mais **la compréhension globale et la capacité à expliquer avec ses propres mots**.
+
+.. warning::
+
+    À l’oral, **reformuler simplement vaut mieux que réciter parfaitement**.
+
+
+
+Pourquoi la culture générale est décisive
+-----------------------------------------
+
+- L’expert cherche à évaluer **le raisonnement**
+- Les liens entre les notions sont essentiels
+
+
+La solution : la méthode de Leitner et les flashcards
+-----------------------------------------------------
+
+La méthode la plus efficace pour préparer l’oral est la
+**méthode de Leitner avec des flashcards**.
+
+Comment s’entraîner efficacement
+--------------------------------
+
+- Réviser **un peu chaque jour**
+- Parler **à voix haute**
+- Expliquer comme si vous enseigniez
+- Reformuler sans lire
+
+
+
+.. warning::
+
+   **L’oral se prépare en parlant entre camarades, pas en apprenant seul.**
+
+   Si tu peux répondre à un autre élève,
+   alors tu as compris.
+
+
+
+.. important::
+
+   **Pour les examens ORAUX et pour les révisions générales avec le système de Leitner**
+
+   https://cfctselec.github.io/cfcflashcards/
+
+

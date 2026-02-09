@@ -1,0 +1,8 @@
+Révision pour le CFC
+====================
+
+.. toctree::
+   :maxdepth: 2
+
+   ecrits/index
+   oraux/index

@@ -1,0 +1,13 @@
+Guide pour le CFC en électricité
+================================
+
+
+.. toctree::
+   :caption: Table des matières
+   :numbered:
+   :maxdepth: 3
+
+   elec_docs/cfc_revision/index
+   elec_docs/electronique/index
+
+
